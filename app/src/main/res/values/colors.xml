@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="negm_void">#FF03060E</color>
+    <color name="negm_navy">#FF081226</color>
+    <color name="negm_electric">#FF2F81F7</color>
+    <color name="negm_cyan">#FF58D1FF</color>
+    <color name="negm_white">#FFF0F5FF</color>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NEGM AI</string>
+    <string name="app_tagline">مساعدك الصوتي الشخصي الذكي</string>
+    <string name="wake_phrase_display">Hey NEGM</string>
+    <string name="wake_service_channel_name">خدمة الاستماع لـ Hey NEGM</string>
+    <string name="wake_service_channel_desc">تشغيل مستمر للاستماع لكلمة التنبيه Hey NEGM في الخلفية</string>
+    <string name="wake_service_notif_title">NEGM AI في وضع الاستعداد</string>
+    <string name="wake_service_notif_text">قل "Hey NEGM" أو "يا نجم" لبدء التحدث</string>
+    <string name="wake_service_action_stop">إيقاف</string>
+    <string name="wake_service_action_open">فتح</string>
+    <string name="accessibility_service_label">NEGM AI - قراءة الشاشة والتحكم</string>
+    <string name="accessibility_service_desc">يسمح لـ NEGM AI بقراءة النصوص والأزرار الظاهرة على الشاشة عند طلبك فقط، وتنفيذ النقرات أو التنقلات البسيطة مثل الرجوع والرئيسية. لا يقرأ كلمات المرور أو التطبيقات البنكية.</string>
+    <string name="notification_listener_label">NEGM AI - قراءة الإشعارات</string>
+    <string name="shortcut_overlay_short">اسأل NEGM</string>
+    <string name="shortcut_overlay_long">فتح واجهة المساعد الصوتي السريعة</string>
+    <string name="overlay_title">NEGM AI</string>
+    <string name="status_standby">في وضع الاستعداد</string>
+    <string name="status_listening">بأسمعك الآن...</string>
+    <string name="status_processing">بافكر في طلبك...</string>
+    <string name="status_speaking">باتكلم الآن...</string>
+    <string name="status_executing">بأنفّذ الأمر...</string>
+    <string name="status_error">حصل خطأ</string>
+</resources>

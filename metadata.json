@@ -1,0 +1,6 @@
+{
+  "name": "NEGM AI",
+  "description": "مساعد صوتي شخصي ذكي باللغة العربية المصرية مع ربط خادم PocketPal المحلي والتحكم بأوامر Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
