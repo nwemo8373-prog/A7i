@@ -42,7 +42,7 @@ jobs:
           if [ ! -x "$SDKMANAGER" ]; then
             SDKMANAGER="$(find "$SDK_ROOT/cmdline-tools" -name sdkmanager -type f | head -n 1)"
           fi
-          yes | "$SDKMANAGER" --licenses > /dev/null || true
+          { yes || true; } | "$SDKMANAGER" --licenses > /dev/null
           "$SDKMANAGER" "platform-tools" "platforms;android-37.0" "build-tools;37.0.0" || \
             "$SDKMANAGER" "platform-tools" "platforms;android-37" "build-tools;37.0.0" || \
             "$SDKMANAGER" "platform-tools" "platforms;android-37" "build-tools;36.0.0"
@@ -101,6 +101,12 @@ jobs:
         run: |
           set -euo pipefail
           TAG="debug-latest"
-          gh release view "$TAG" >/dev/null 2>&1 || \
-            gh release create "$TAG" --title "NEGM AI Debug Build" --notes "أحدث نسخة APK تجريبية مبنية تلقائياً من GitHub Actions." --prerelease
-          gh release upload "$TAG" NEGM-AI-debug.apk --clobber
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" NEGM-AI-debug.apk --clobber
+          else
+            gh release create "$TAG" NEGM-AI-debug.apk \
+              --target "${{ github.sha }}" \
+              --title "NEGM AI Debug Build" \
+              --notes "أحدث نسخة APK تجريبية مبنية تلقائياً من GitHub Actions." \
+              --prerelease
+          fi
